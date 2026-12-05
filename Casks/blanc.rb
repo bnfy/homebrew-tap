@@ -1,9 +1,9 @@
 cask "blanc" do
   arch arm: "-arm64"
 
-  version "1.54.0"
-  sha256 arm:   "3c146cef5ead7b06d1611ba1d026280d01cbc003d3a267593d0584760d236474",
-         intel: "94cc6c08dbf3eae1eb3b80f7ce933b04526f8834a9c00432e76fe1d3c9b29c02"
+  version "1.55.0"
+  sha256 arm:   "865c327ece4bd998299a8484fa9c6737a3c4190b6da00c261e972e4b2611dea1",
+         intel: "ec6fd15fd9031321f4521827856d7b72a37e1b0909a4eecd122733e49aaef7c7"
 
   url "https://github.com/bnfy/blanc/releases/download/v#{version}/Blanc-#{version}#{arch}.dmg"
   name "Blanc"
